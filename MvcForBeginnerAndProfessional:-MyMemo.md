@@ -11,7 +11,9 @@
 * You can configure your custom route using the MapRoute extension method. You need to provide at least two parameters in MapRoute function i.e. route name and URL pattern. The Default parameter is optional.
 * The Route Constraint in ASP.NET MVC Routing allows us to apply a regular expression to a URL segment to restrict whether the route will match the request. In simple words, we say that **Route constraint is a way to put some validation around the defined route**.
 
-
+##### What is the difference between Routing and URL Rewriting?
+URL rewriting is focused on mapping one URL (new URL) to another URL (old URL) while routing is focused on mapping a URL to a resource.
+URL rewriting rewrites your old URL to a new one while routing never rewrites your old URL to a new one but it maps to the original route.
 
 ##### How is the routing table created in ASP.NET MVC?
 * When an MVC application first starts, the Application_Start() method in global.asax is called. This method calls the RegisterRoutes() method. The RegisterRoutes() method creates the routing table for the MVC application
