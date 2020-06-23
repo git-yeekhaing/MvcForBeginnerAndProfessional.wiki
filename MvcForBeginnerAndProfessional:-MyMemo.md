@@ -5,3 +5,4 @@
 * At runtime, Routing engine uses the Route table for matching the incoming request’s URL pattern against the URL patterns defined in the Route table. We can register one or more URL patterns to the Route table at Application_Start event.
 * You can register a route in the RouteConfig class, which is in RouteConfig.cs file under the App_Start folder
 * After configuring the routes in RouteConfig class, you need to register it in the Application_Start() event in the Global.asax file.
+![Routing Process](https://dotnettutorials.net/wp-content/uploads/2018/07/Routing-in-ASP.NET-MVC-Application-768x567.png)
