@@ -21,6 +21,7 @@ URL rewriting rewrites your old URL to a new one while routing never rewrites yo
 ##### How is the routing table created in ASP.NET MVC?
 When an MVC application first starts, the Application_Start() method in global.asax is called. This method calls the RegisterRoutes() method. The RegisterRoutes() method creates the routing table for the MVC application
 
+#### Attribute Routing in ASP.NET MVC
 
 
 
