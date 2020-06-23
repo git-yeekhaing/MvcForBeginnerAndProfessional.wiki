@@ -6,4 +6,7 @@
 * You can register a route in the RouteConfig class, which is in RouteConfig.cs file under the App_Start folder
 * After configuring the routes in RouteConfig class, you need to register it in the Application_Start() event in the Global.asax file.
 ![Routing Process](https://dotnettutorials.net/wp-content/uploads/2018/07/Routing-in-ASP.NET-MVC-Application-768x567.png)
-##### Custom Routing in ASP.NET MVC
+#### Custom Routing in ASP.NET MVC
+* if you want to follow your own convention then you would need to modify the default route or you need to create your own route. 
+* You can configure your custom route using the MapRoute extension method. You need to provide at least two parameters in MapRoute function i.e. route name and URL pattern. The Default parameter is optional.
+* The Route Constraint in ASP.NET MVC Routing allows us to apply a regular expression to a URL segment to restrict whether the route will match the request. In simple words, we say that **Route constraint is a way to put some validation around the defined route**.
