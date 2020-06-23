@@ -1,1 +1,1 @@
-                      # Welcome to the MvcForBeginnerAndProfessional wiki!
+# Welcome to the MvcForBeginnerAndProfessional wiki!
