@@ -6,3 +6,4 @@
 * You can register a route in the RouteConfig class, which is in RouteConfig.cs file under the App_Start folder
 * After configuring the routes in RouteConfig class, you need to register it in the Application_Start() event in the Global.asax file.
 ![Routing Process](https://dotnettutorials.net/wp-content/uploads/2018/07/Routing-in-ASP.NET-MVC-Application-768x567.png)
+##### Custom Routing in ASP.NET MVC
